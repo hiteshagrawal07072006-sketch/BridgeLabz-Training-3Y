@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jQuery Practical Assignment</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>jQuery Practical Assignment</h1>
+    <p>Examples of selectors, DOM manipulation, events, effects and traversing</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Selectors and CSS / Actions</h2>
+      <p id="intro">This paragraph is selected using an ID selector.</p>
+      <p class="sample">This paragraph uses a class selector.</p>
+      <input id="nameInput" type="text" placeholder="Enter your name">
+      <button id="greetBtn">Show Greeting</button>
+      <button id="styleBtn">Change Styling</button>
+      <p id="greeting" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>2. Content Manipulation</h2>
+      <p id="contentResult">Original content</p>
+      <button id="textBtn">Set Text</button>
+      <button id="htmlBtn">Set HTML</button>
+      <button id="valueBtn">Read Input Value</button>
+      <p id="valueResult"></p>
+    </section>
+
+    <section class="card">
+      <h2>3. Structure Manipulation</h2>
+      <ul id="studentList">
+        <li>Aditya</li>
+        <li>Deepak</li>
+        <li>Riya</li>
+      </ul>
+      <button id="prependBtn">Prepend Student</button>
+      <button id="appendBtn">Append Student</button>
+      <button id="beforeBtn">Add Before List</button>
+      <button id="afterBtn">Add After List</button>
+      <button id="emptyBtn">Empty List</button>
+      <button id="removeBtn">Remove List</button>
+      <div id="listMessages"></div>
+    </section>
+
+    <section class="card">
+      <h2>4. Attribute and Class Manipulation</h2>
+      <a id="demoLink" href="https://example.com" target="_blank">Example link</a>
+      <p id="classText">Use the buttons to add, remove or toggle a class.</p>
+      <button id="addClassBtn">Add Class</button>
+      <button id="removeClassBtn">Remove Class</button>
+      <button id="toggleClassBtn">Toggle Class</button>
+      <button id="attrBtn">Change Link</button>
+    </section>
+
+    <section class="card">
+      <h2>5. Events</h2>
+      <div id="eventBox" tabindex="0">Click, double-click, or hover over this box</div>
+      <input id="eventInput" type="text" placeholder="Type something">
+      <form id="demoForm">
+        <input id="formName" type="text" placeholder="Enter name" required>
+        <button type="submit">Submit Form</button>
+      </form>
+      <p id="eventResult" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>6. Effects and Animations</h2>
+      <div class="button-row">
+        <button id="showBtn">Show</button><button id="hideBtn">Hide</button>
+        <button id="toggleBtn">Toggle</button><button id="fadeBtn">Fade Toggle</button>
+        <button id="slideBtn">Slide Toggle</button><button id="animateBtn">Animate</button>
+      </div>
+      <div id="effectPanel">jQuery Effects Panel</div>
+    </section>
+
+    <section class="card">
+      <h2>7. DOM Traversing</h2>
+      <p>Click a student name to highlight its parent and siblings.</p>
+      <ul id="traverseList">
+        <li>Student One</li>
+        <li class="selected">Student Two</li>
+        <li>Student Three</li>
+        <li>Student Four</li>
+      </ul>
+      <button id="traverseBtn">Highlight Selected Element's Parent</button>
+      <button id="filterBtn">Highlight Even Items</button>
+    </section>
+
+    <section class="card">
+      <h2>8. jQuery noConflict()</h2>
+      <p id="conflictResult">This section demonstrates assigning jQuery to a custom variable.</p>
+      <button id="conflictBtn">Run noConflict Demo</button>
+    </section>
+  </main>
+
+  <footer><p>Made for a beginner-level jQuery practical assignment.</p></footer>
+</body>
+</html>

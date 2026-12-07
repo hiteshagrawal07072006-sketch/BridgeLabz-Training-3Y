@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJAX & Fetch API Practical Assignment</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <p class="eyebrow">JAVASCRIPT PRACTICAL</p>
+      <h1>AJAX & Fetch API</h1>
+      <p>Explore asynchronous HTTP requests, CRUD operations and dynamic page updates.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro panel">
+      <h2>How this practical works</h2>
+      <p>Choose a request method below. Results and errors appear on the page, so you do not need to open the browser console.</p>
+      <div class="chips"><span>XMLHttpRequest</span><span>Fetch API</span><span>Axios</span><span>jQuery AJAX</span><span>JSON Server</span></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / AJAX WITH XHR</p><h2>XMLHttpRequest</h2></div>
+        <span class="tag">GET · POST · PUT · DELETE</span>
+      </div>
+      <p>Make a background HTTP request using the built-in <code>XMLHttpRequest</code> object.</p>
+      <div class="button-row">
+        <button data-action="xhr-get">GET posts</button>
+        <button data-action="xhr-post">POST a post</button>
+        <button data-action="xhr-put">PUT update</button>
+        <button data-action="xhr-delete" class="secondary">DELETE post</button>
+      </div>
+      <pre class="output" id="xhrOutput">Your XMLHttpRequest result will appear here.</pre>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / MODERN JAVASCRIPT</p><h2>Fetch API</h2></div>
+        <span class="tag">Promises · async/await</span>
+      </div>
+      <p>Fetch returns a Promise. Try the same HTTP methods using both syntax styles.</p>
+      <h3>Using then() and catch()</h3>
+      <div class="button-row">
+        <button data-action="fetch-get">GET posts</button>
+        <button data-action="fetch-post">POST a post</button>
+      </div>
+      <h3>Using async/await</h3>
+      <div class="button-row">
+        <button data-action="fetch-put">PUT update</button>
+        <button data-action="fetch-delete" class="secondary">DELETE post</button>
+      </div>
+      <pre class="output" id="fetchOutput">Your Fetch API result will appear here.</pre>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 / HTTP CLIENT LIBRARY</p><h2>Axios</h2></div>
+        <span class="tag">Automatic JSON handling</span>
+      </div>
+      <p>Axios is a Promise-based HTTP client. It returns parsed response data in <code>response.data</code>.</p>
+      <div class="button-row">
+        <button data-action="axios-get">GET posts</button>
+        <button data-action="axios-post">POST a post</button>
+        <button data-action="axios-put">PUT update</button>
+        <button data-action="axios-delete" class="secondary">DELETE post</button>
+      </div>
+      <pre class="output" id="axiosOutput">Your Axios result will appear here.</pre>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">04 / JQUERY AJAX</p><h2>jQuery AJAX</h2></div>
+        <span class="tag">Callbacks · $.ajax()</span>
+      </div>
+      <p>Use jQuery's <code>$.ajax()</code> configuration object with success and error callbacks.</p>
+      <div class="button-row">
+        <button data-action="jquery-get">GET posts</button>
+        <button data-action="jquery-post">POST a post</button>
+        <button data-action="jquery-put">PUT update</button>
+        <button data-action="jquery-delete" class="secondary">DELETE post</button>
+      </div>
+      <pre class="output" id="jqueryOutput">Your jQuery AJAX result will appear here.</pre>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">05 / RESPONSE DISPLAY</p><h2>Render API data on the page</h2></div>
+        <span class="tag">JSON → HTML</span>
+      </div>
+      <p>Fetch a list of users and render their names and email addresses as HTML cards.</p>
+      <button id="loadUsers">Load users</button>
+      <div id="users" class="user-grid"><p class="muted">User cards will appear here.</p></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">06 / LOCAL MOCK BACKEND</p><h2>JSON Server CRUD</h2></div>
+        <span class="tag">localhost:3000</span>
+      </div>
+      <p>This section connects to a local JSON Server using Fetch. Start the server by following <code>README.md</code>.</p>
+      <form id="studentForm" class="student-form">
+        <input id="studentName" placeholder="Student name" required>
+        <input id="studentAge" type="number" min="1" placeholder="Age" required>
+        <input id="studentCourse" placeholder="Course" required>
+        <button type="submit">Add student</button>
+      </form>
+      <div class="button-row">
+        <button id="loadStudents">GET all students</button>
+        <button id="updateStudent" class="secondary">PATCH student 1 score</button>
+        <button id="deleteStudent" class="danger">DELETE student 3</button>
+      </div>
+      <div id="studentList" class="student-list"><p class="muted">Local student records will appear here.</p></div>
+      <pre class="output" id="jsonServerOutput">JSON Server status will appear here.</pre>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">07 / ERROR HANDLING</p><h2>Test an HTTP error</h2></div>
+        <span class="tag">404 · Network errors</span>
+      </div>
+      <p>Request a post ID that does not exist and observe the status handling.</p>
+      <button id="errorTest" class="secondary">Test 404 with Fetch</button>
+      <pre class="output" id="errorOutput">Error test result will appear here.</pre>
+    </section>
+  </main>
+
+  <footer><p>AJAX & Fetch API Practical Assignment · Built with HTML, CSS and JavaScript</p></footer>
+</body>
+</html>

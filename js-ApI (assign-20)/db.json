@@ -1,0 +1,45 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Amit",
+      "age": 20,
+      "course": "JavaScript",
+      "score": 85
+    },
+    {
+      "id": 2,
+      "name": "Pooja",
+      "age": 22,
+      "course": "React",
+      "score": 90
+    },
+    {
+      "id": 3,
+      "name": "Rahul",
+      "age": 21,
+      "course": "Python",
+      "score": 78
+    }
+  ],
+  "marks": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "subject": "Math",
+      "score": 90
+    },
+    {
+      "id": 2,
+      "studentId": 1,
+      "subject": "Science",
+      "score": 88
+    },
+    {
+      "id": 3,
+      "studentId": 2,
+      "subject": "English",
+      "score": 92
+    }
+  ]
+}

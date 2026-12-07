@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Arial, sans-serif; background: #f3f6fb;
+  color: #1d2939; line-height: 1.6;
+}
+header { background: #102a43; color: white; text-align: center; padding: 28px 16px; }
+header h1 { margin: 0 0 6px; }
+main { width: min(950px, 92%); margin: 24px auto; }
+.card {
+  background: white; margin: 18px 0; padding: 22px; border-radius: 12px;
+  box-shadow: 0 3px 14px rgba(16,42,67,.08);
+}
+h2 { color: #176b87; margin-top: 0; }
+button {
+  border: 0; border-radius: 7px; padding: 9px 14px; margin: 5px 4px 5px 0;
+  color: white; background: #176b87; cursor: pointer;
+}
+button:hover { background: #0f4c5c; }
+input { padding: 10px; border: 1px solid #b8c4ce; border-radius: 7px; margin: 5px 4px 5px 0; }
+#eventBox, #effectPanel {
+  padding: 22px; margin: 14px 0; border-radius: 9px; text-align: center;
+  background: #d8eef5; border: 1px solid #91c8d8;
+}
+#effectPanel { width: 240px; height: 115px; display: flex; align-items: center; justify-content: center; }
+.highlight { background: #fff2a8; border-left: 5px solid #e0a800; padding: 10px; }
+.event-active { background: #c9f2d1 !important; }
+.selected { font-weight: bold; color: #176b87; }
+li { padding: 4px; }
+footer { text-align: center; color: #667085; padding: 20px; }

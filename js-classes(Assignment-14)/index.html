@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Lectures 11-13</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>JavaScript Practical Assignment</h1>
+        <p>Lectures 11–13: Objects, Classes, Forms & Regex</p>
+
+        <!-- 1. Objects -->
+        <section>
+            <h2>1. JavaScript Objects</h2>
+            <button onclick="objectDemo()">Run Object Demo</button>
+            <pre id="objectOutput"></pre>
+        </section>
+
+        <!-- 2. Nested Objects -->
+        <section>
+            <h2>2. Nested Objects & Destructuring</h2>
+            <button onclick="nestedDemo()">Run Nested Object Demo</button>
+            <pre id="nestedOutput"></pre>
+        </section>
+
+        <!-- 3. Object Methods -->
+        <section>
+            <h2>3. Object Cloning & Methods</h2>
+            <button onclick="cloneDemo()">Run Clone Demo</button>
+            <pre id="cloneOutput"></pre>
+        </section>
+
+        <!-- 4. Login Form -->
+        <section>
+            <h2>4. Login Form</h2>
+
+            <form id="loginForm">
+                <input type="text" id="username" placeholder="Username">
+                <input type="password" id="password" placeholder="Password">
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="loginOutput"></p>
+        </section>
+
+        <!-- 5. Regular Expressions -->
+        <section>
+            <h2>5. Regular Expressions</h2>
+
+            <input type="text" id="email" placeholder="Enter Email">
+            <button onclick="validateEmail()">Validate Email</button>
+
+            <input type="text" id="phone" placeholder="Enter Phone Number">
+            <button onclick="validatePhone()">Validate Phone</button>
+
+            <p id="regexOutput"></p>
+        </section>
+
+        <!-- 6. Student Registration -->
+        <section>
+            <h2>6. Student Registration Form</h2>
+
+            <form id="regForm">
+
+                <input type="text" id="name" placeholder="Enter Name">
+
+                <input type="email" id="studentEmail" placeholder="Enter Email">
+
+                <input type="number" id="age" placeholder="Enter Age">
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <h3>Registered Students</h3>
+
+            <div id="studentOutput"></div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
